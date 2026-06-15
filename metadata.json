@@ -1,0 +1,8 @@
+{
+  "name": "Sora De - Crafted Moments",
+  "description": "Premium photobooth experience and handmade keepsakes studio in Raipur, India.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

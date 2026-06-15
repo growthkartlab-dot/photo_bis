@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  /* Brand Colors */
+  --color-sora-cream: #FFFCF9;
+  --color-sora-pink: #F8E7E6;
+  --color-sora-rose: #D4a3a3;
+  --color-sora-blush: #FFECEE;
+  --color-sora-black: #1C1917;
+}
+
+body {
+  background-color: var(--color-sora-cream);
+  color: var(--color-sora-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Studio Grid Pattern inspired by Polaroid Booth */
+.bg-grid-pattern {
+  background-color: var(--color-sora-cream);
+  background-image: 
+    linear-gradient(var(--color-sora-pink) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-sora-pink) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center center;
+}
+
+/* Premium Masonry Gallery */
+.masonry-grid {
+  column-count: 2;
+  column-gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-grid {
+    column-count: 3;
+    column-gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid {
+    column-count: 4;
+  }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-item {
+    margin-bottom: 1.5rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Conceal scrollbar for cleaner UI */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-sora-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-sora-rose);
+  border-radius: 4px;
+}
